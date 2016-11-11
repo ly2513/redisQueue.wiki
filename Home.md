@@ -1,0 +1,9 @@
+`redisQueue`队列库是基于redis队列实现的一套队列任务处理机制，同时提供了`Symfony`的`command`组件的队列命令.
+
+## 队列使用说明
++ 创建队列命令
+
+```
+  queue:create
+```
+ 
