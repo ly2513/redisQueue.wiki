@@ -6,4 +6,16 @@
 ```
   queue:create
 ```
+
++ 查看失败队列命令
+
+```
+queue:failed
+```
+
++ 执行队列命令
+
+```
+queue:work
+```
  
